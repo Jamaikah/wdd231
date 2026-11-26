@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+header {
+    background-color: #3b5e5e;
+    padding: 10px;
+}
+
+body {
+    background-color: #19222d;
+}
+
+h1, h2, p {
+    color: #E6E9E8;
+}
+
+h1 {
+    font-family: "Space Grotesk", sans-serif;
+    margin-left: 10px;
+}
+
+h2 {
+    font-family: "Outfit", sans-serif;
+    margin: 1rem;
+}
+
+main {
+    padding: 10px;
+}
+
+p {
+    margin-left: 1rem;
+    font-size: 18px;
+}
+
+.domain {
+    font-weight: bold;
+}
+
+img {
+    margin-left: 1rem;
+    width: 500px;
+}
+
+.mobile {
+    margin-bottom: 10px;
+}
+
+.wide {
+    margin-top: 2rem;
+    margin-bottom: 10px;
+}
