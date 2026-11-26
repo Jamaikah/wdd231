@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Chamber Join Page for Week 4's Assignment. The second to the last assignment for the Chamber of Commerce Page">
+    <meta name="author" content="Haezell Jamaikah Abdul">
+    <meta property="og:title" content="Chamber Join Page">
+    <meta property="og:description"
+        content="This Chamber Join Page is our second to the last assignment that will be working on the Chamber of Commerce">
+    <meta property="og:image" content="https://jamaikah.github.io/wdd231/chamber/images/cdococ-logo.jpg">
+    <meta property="og:url" content="https://jamaikah.github.io/wdd231/chamber/directory.html">
+    <title>Chamber Join Page</title>
+    <link rel="icon" href="cdococ-logo.ico">
+    <link rel="stylesheet" href="styles/directory.css">
+    <link rel="stylesheet" href="styles/directory-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <script src="scripts/join.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/cdococ-logo.svg" alt="Logo of Cagayan de Oro Chamber of Commerce">
+        <span>Cagayan de Oro Chamber of Commerce</span>
+        <nav class="navigation" id="navigation">
+            <a href="https://jamaikah.github.io/wdd231/chamber/index.html">Home</a>
+            <a href="https://jamaikah.github.io/wdd231/chamber/directory.html">Directory</a>
+            <a href="#">Join</a>
+            <a href="#">Discover</a>
+        </nav>
+        <button id="ham-btn" class="hamburger" aria-label="navigation menu"></button>
+    </header>
+    <main>
+        <h1>Join the Chamber!</h1>
+
+        <div class="layout">
+            <fieldset class="join-form">
+                <form method="get" action="thankyou.html">
+                    <label for="firstName">First Name
+                        <input name="firstName" id="firstName" type="text" title="Enter your first name" autocomplete="given-name"
+                            required>
+                    </label>
+            
+                    <label for="lastName">Last Name
+                        <input name="lastName" id="lastName" type="text" title="Enter your last name" autocomplete="family-name"
+                            required>
+                    </label>
+            
+                    <label for="organizationalTitle">Organization
+                        <input type="text" name="organizationalTitle" id="organizationalTitle"
+                            title="Letters, hyphens and spaces only, at least 7 characters" pattern="[A-Za-z\- ]{7,}"
+                            autocomplete="organization-title" required>
+                    </label>
+            
+                    <label for="emailAddress">Email Address
+                        <input type="email" name="emailAddress" id="emailAddress" autocomplete="email"
+                            title="Enter your email address" placeholder="email@example.com" required>
+                    </label>
+            
+                    <label for="phoneNumber">Mobile Phone Number
+                        <input type="tel" name="phoneNumber" id="phoneNumber" autocomplete="tel" title="Enter mobile phone number"
+                            required>
+                    </label>
+            
+                    <label for="businessName">Business/Organization Name
+                        <input type="text" name="businessName" id="bussinessName" autocomplete="organization"
+                            title="Enter your business/organization name" required>
+                    </label>
+            
+                    <label for="membershipLevel">Membership Level
+                        <select name="membershipLevel" id="membershipLevel" title="Select a membership level" required>
+                            <option value="" disabled selected>Select a level</option>
+                            <option value="np">NP Membership</option>
+                            <option value="bronze">Bronze Membership</option>
+                            <option value="silver">Silver Membership</option>
+                            <option value="gold">Gold Membership</option>
+                        </select>
+                    </label>
+            
+                    <label for="businessDesc">Business/Organization Description
+                        <textarea name="businessDesc" id="businessDesc"
+                            title="Briefly describe your business/organization"></textarea>
+                    </label>
+            
+            
+                    <input type="hidden" name="timestamp" id="timestamp">
+            
+                    <button type="submit">Join Chamber</button>
+                </form>
+            </fieldset>
+        </div>
+        
+
+        
+        <section class="membership-cards">
+            <h2>Membership Levels</h2>
+
+            <article class="np-card">
+                <h3>NP Membership Level</h3>
+                <p>For non-profit organizations</p>
+                <button id="npOpen">Learn More</button>
+            </article>
+
+            <article class="bronze-card">
+                <h3>Bronze Membership</h3>
+                <button id="bronzeOpen">Learn More</button>
+            </article>
+
+            <article class="silver-card">
+                <h3>Silver Membership</h3>
+                <button id="silverOpen">Learn More</button>
+            </article>
+
+            <article class="gold-card">
+                <h3>Gold Membership</h3>
+                <button id="goldOpen">Learn More</button>
+            </article>
+        </section>
+
+        <dialog id="npDialog">
+            <div class="modal-header">
+                <h2>NP Membership</h2>
+                <button id="npClose" aria-label="Close">X</button>
+            </div>
+            <p>For non-profit organizations</p>
+            <p><strong>Benefits include:</strong></p>
+            <ul>
+                <li>Free registration and membership</li>
+                <li>Access to community networking events</li>
+                <li>Monthly chamber newsletter</li>
+                <li>Invitations to community outreach programs</li>
+                <li>Participation in non-profit networking activities</li>
+            </ul>
+            <p><strong>COST: Free</strong></p>
+        </dialog>
+        
+        <dialog id="bronzeDialog">
+            <div class="modal-header">
+                <h2>Bronze Membership</h2>
+                <button id="bronzeClose" aria-label="Close">X</button>
+            </div>
+            <p><strong>Benefits include:</strong></p>
+            <ul>
+                <li>Business listing in the chamber directory</li>
+                <li>Access to basic business workshops</li>
+                <li>10% discount on chamber events</li>
+                <li>Access to general networking events</li>
+                <li>Business announcements on chamber social media</li>
+            </ul>
+            <p><strong>COST: $25.00 annual</strong></p>
+        </dialog>
+        
+        <dialog id="silverDialog">
+            <div class="modal-header">
+                <h2>Silver Membership</h2>
+                <button id="silverClose" aria-label="Close">X</button>
+            </div>
+            <p><strong>Benefits include:</strong></p>
+            <ul>
+                <li>All Bronze Membership benefits</li>
+                <li>20% discount on chamber events</li>
+                <li>Priority registration for training and seminars</li>
+                <li>One business spotlight on the homepage per year</li>
+                <li>Two promotional social media features per year</li>
+                <li>Invitations to exclusive business networking events</li>
+            </ul>
+            <p><strong>COST: $45.00 annual</strong></p>
+        </dialog>
+        
+        <dialog id="goldDialog">
+            <div class="modal-header">
+                <h2>Gold Membership</h2>
+                <button id="goldClose" aria-label="Close">X</button>
+            </div>
+            <p><strong>Benefits include:</strong></p>
+            <ul>
+                <li>All Silver Membership benefits</li>
+                <li>Free admission to selected chamber events</li>
+                <li>30% discount on chamber-sponsored training</li>
+                <li>Featured business placement on the homepage</li>
+                <li>Monthly business spotlight opportunities</li>
+                <li>Priority access to sponsorship opportunities</li>
+                <li>Exclusive invitations to VIP business gatherings</li>
+                <li>Complimentary access to selected professional development programs</li>
+            </ul>
+            <p><strong>COST: $75.00 annual</strong></p>
+        </dialog>
+
+    </main>
+    <footer>
+        <div class="info">
+            <p>Cagayan de Oro Chamber of Commerce</p>
+            <p>849 Zorvindle Crescent</p>
+            <p>849 Zorvindle Crescent, Brindlewick, North Veloria</p>
+            <p>cdococ@email.com</p>
+            <p>+63 900-847-2916</p>
+        </div>
+        <div class="social">
+            <a href="https://linkedin.com" target="_blank"><img src="images/linkedin.svg" alt="Linkedin Profile"
+                    width="40" height="40"></a>
+            <a href="https://x.com/home" target="_blank"><img src="images/twitter.svg" alt="Twitter Profile" width="40"
+                    height="40"></a>
+            <a href="https://www.youtube.com/" target="_blank"><img src="images/youtube.svg" alt="Youtube Channel"
+                    width="40" height="40"></a>
+        </div>
+        <div class="student">
+            <p>WDD 231 Class Project</p>
+            <p>© <span id="currentyear"></span> | Haezell Jamaikah Abdul | Philippines
+            </p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+
+</html>

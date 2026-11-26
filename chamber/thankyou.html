@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Chamber's Join Page Confirmation for successfully submitting the form.">
+    <meta name="author" content="Haezell Jamaikah Abdul">
+    <meta property="og:title" content="Confirmation Page">
+    <meta property="og:description"
+        content="Thank You Page for successfully submitting the form in the Chamber's Join Page">
+    <meta property="og:image" content="https://jamaikah.github.io/wdd231/chamber/images/cdococ-logo.jpg">
+    <meta property="og:url" content="https://jamaikah.github.io/wdd231/chamber/directory.html">
+    <title>Form Successfully Submitted</title>
+    <link rel="icon" href="cdococ-logo.ico">
+    <link rel="stylesheet" href="styles/directory.css">
+    <link rel="stylesheet" href="styles/directory-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <script src="scripts/join.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <img src="images/cdococ-logo.svg" alt="Logo of Cagayan de Oro Chamber of Commerce">
+        <span>Cagayan de Oro Chamber of Commerce</span>
+        <nav class="navigation" id="navigation">
+            <a href="https://jamaikah.github.io/wdd231/chamber/index.html">Home</a>
+            <a href="https://jamaikah.github.io/wdd231/chamber/directory.html">Directory</a>
+            <a href="#">Join</a>
+            <a href="#">Discover</a>
+        </nav>
+        <button id="ham-btn" class="hamburger" aria-label="navigation menu"></button>
+    </header>
+    <main>
+        <h1>Thank you for joining!</h1>
+        <p>We appreciate your interest in the Cagayan de Oro Chamber of Commerce. Here is what you submitted:</p>
+        
+        <section class="submission">
+            <p><strong>First Name:</strong> <span id="sub-firstName"></span></p>
+            <p><strong>Last Name:</strong> <span id="sub-lastName"></span></p>
+            <p><strong>Email:</strong> <span id="sub-email"></span></p>
+            <p><strong>Mobile Number:</strong> <span id="sub-phone"></span></p>
+            <p><strong>Business Name:</strong> <span id="sub-business"></span></p>
+            <p><strong>Submitted On:</strong> <span id="sub-timestamp"></span></p>
+        </section>
+    </main>
+    <footer>
+        <div class="info">
+            <p>Cagayan de Oro Chamber of Commerce</p>
+            <p>849 Zorvindle Crescent</p>
+            <p>849 Zorvindle Crescent, Brindlewick, North Veloria</p>
+            <p>cdococ@email.com</p>
+            <p>+63 900-847-2916</p>
+        </div>
+        <div class="social">
+            <a href="https://linkedin.com" target="_blank"><img src="images/linkedin.svg" alt="Linkedin Profile"
+                    width="40" height="40"></a>
+            <a href="https://x.com/home" target="_blank"><img src="images/twitter.svg" alt="Twitter Profile" width="40"
+                    height="40"></a>
+            <a href="https://www.youtube.com/" target="_blank"><img src="images/youtube.svg" alt="Youtube Channel"
+                    width="40" height="40"></a>
+        </div>
+        <div class="student">
+            <p>WDD 231 Class Project</p>
+            <p>© <span id="currentyear"></span> | Haezell Jamaikah Abdul | Philippines
+            </p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
+</body>
+
+</html>
