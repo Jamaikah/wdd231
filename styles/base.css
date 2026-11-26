@@ -222,3 +222,8 @@ h2 {
     font-family: "Libre Baskerville", serif;
     font-size: 0.9rem;
 }
+
+dialog {
+    border: 1px solid black;
+    
+}

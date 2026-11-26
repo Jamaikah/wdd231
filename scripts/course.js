@@ -122,3 +122,7 @@ filterButtons.forEach(button => {
 });
 
 coursesDisplay(courses);
+
+const modal = document.querySelector("")
+
+modal.showModal();
