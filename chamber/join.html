@@ -40,8 +40,9 @@
         <h1>Join the Chamber!</h1>
 
         <div class="layout">
-            <fieldset class="join-form">
-                <form method="get" action="thankyou.html">
+            <form method="get" action="thankyou.html">
+                <fieldset class="join-form">
+                    <legend>Membership Application Form</legend>
                     <label for="firstName">First Name
                         <input name="firstName" id="firstName" type="text" title="Enter your first name" autocomplete="given-name"
                             required>
@@ -92,36 +93,38 @@
                     <input type="hidden" name="timestamp" id="timestamp">
             
                     <button type="submit">Join Chamber</button>
-                </form>
-            </fieldset>
+                </fieldset>
+            </form>
+
+            <section class="membership-cards">
+                <h2>Membership Levels</h2>
+            
+                <article class="np-card">
+                    <h3>NP Membership Level</h3>
+                    <p>For non-profit organizations</p>
+                    <button id="npOpen">Learn More</button>
+                </article>
+            
+                <article class="bronze-card">
+                    <h3>Bronze Membership</h3>
+                    <button id="bronzeOpen">Learn More</button>
+                </article>
+            
+                <article class="silver-card">
+                    <h3>Silver Membership</h3>
+                    <button id="silverOpen">Learn More</button>
+                </article>
+            
+                <article class="gold-card">
+                    <h3>Gold Membership</h3>
+                    <button id="goldOpen">Learn More</button>
+                </article>
+            </section>
         </div>
         
 
         
-        <section class="membership-cards">
-            <h2>Membership Levels</h2>
-
-            <article class="np-card">
-                <h3>NP Membership Level</h3>
-                <p>For non-profit organizations</p>
-                <button id="npOpen">Learn More</button>
-            </article>
-
-            <article class="bronze-card">
-                <h3>Bronze Membership</h3>
-                <button id="bronzeOpen">Learn More</button>
-            </article>
-
-            <article class="silver-card">
-                <h3>Silver Membership</h3>
-                <button id="silverOpen">Learn More</button>
-            </article>
-
-            <article class="gold-card">
-                <h3>Gold Membership</h3>
-                <button id="goldOpen">Learn More</button>
-            </article>
-        </section>
+       
 
         <dialog id="npDialog">
             <div class="modal-header">

@@ -9,70 +9,73 @@ navbutton.addEventListener('click', () => {
     navlinks.classList.toggle('show');
 });
 
-document.querySelector("#timestamp").value = new Date().toISOString();
+const timestampField = document.querySelector("#timestamp");
 
-const npOpen = document.querySelector("#npOpen");
-const npDialog = document.querySelector("#npDialog");
-const npClose = document.querySelector("#npClose");
+if (timestampField) {
+    timestampField.value = new Date().toISOString();
 
-npOpen.addEventListener("click", () => {
-    npDialog.showModal();
-});
+    const npOpen = document.querySelector("#npOpen");
+    const npDialog = document.querySelector("#npDialog");
+    const npClose = document.querySelector("#npClose");
 
-npClose.addEventListener("click", () => {
-    npDialog.close();
-});
+    npOpen.addEventListener("click", () => {
+        npDialog.showModal();
+    });
+    npClose.addEventListener("click", () => {
+        npDialog.close();
+    });
 
-const bronzeOpen = document.querySelector("#bronzeOpen");
-const bronzeDialog = document.querySelector("#bronzeDialog");
-const bronzeClose = document.querySelector("#bronzeClose");
+    const bronzeOpen = document.querySelector("#bronzeOpen");
+    const bronzeDialog = document.querySelector("#bronzeDialog");
+    const bronzeClose = document.querySelector("#bronzeClose");
 
-bronzeOpen.addEventListener("click", () => {
-    bronzeDialog.showModal();
-});
+    bronzeOpen.addEventListener("click", () => {
+        bronzeDialog.showModal();
+    });
+    bronzeClose.addEventListener("click", () => {
+        bronzeDialog.close();
+    });
 
-bronzeClose.addEventListener("click", () => {
-    bronzeDialog.close();
-});
+    const silverOpen = document.querySelector("#silverOpen");
+    const silverDialog = document.querySelector("#silverDialog");
+    const silverClose = document.querySelector("#silverClose");
 
-const silverOpen = document.querySelector("#silverOpen");
-const silverDialog = document.querySelector("#silverDialog");
-const silverClose = document.querySelector("#silverClose");
+    silverOpen.addEventListener("click", () => {
+        silverDialog.showModal();
+    });
+    silverClose.addEventListener("click", () => {
+        silverDialog.close();
+    });
 
-silverOpen.addEventListener("click", () => {
-    silverDialog.showModal();
-});
+    const goldOpen = document.querySelector("#goldOpen");
+    const goldDialog = document.querySelector("#goldDialog");
+    const goldClose = document.querySelector("#goldClose");
 
-silverClose.addEventListener("click", () => {
-    silverDialog.close();
-});
-
-const goldOpen = document.querySelector("#goldOpen");
-const goldDialog = document.querySelector("#goldDialog");
-const goldClose = document.querySelector("#goldClose");
-
-goldOpen.addEventListener("click", () => {
-    goldDialog.showModal();
-});
-
-goldClose.addEventListener("click", () => {
-    goldDialog.close();
-});
+    goldOpen.addEventListener("click", () => {
+        goldDialog.showModal();
+    });
+    goldClose.addEventListener("click", () => {
+        goldDialog.close();
+    });
+}
 
 
+const subFirstName = document.querySelector("#sub-firstName");
 
-const params = new URLSearchParams(window.location.search);
+if (subFirstName) {
+    const params = new URLSearchParams(window.location.search);
 
-document.querySelector("#sub-firstName").textContent = params.get("firstName");
-document.querySelector("#sub-lastName").textContent = params.get("lastName");
-document.querySelector("#sub-email").textContent = params.get("emailAddress");
-document.querySelector("#sub-phone").textContent = params.get("phoneNumber");
-document.querySelector("#sub-business").textContent = params.get("businessName");
+    subFirstName.textContent = params.get("firstName");
+    document.querySelector("#sub-lastName").textContent = params.get("lastName");
+    document.querySelector("#sub-email").textContent = params.get("emailAddress");
+    document.querySelector("#sub-phone").textContent = params.get("phoneNumber");
+    document.querySelector("#sub-business").textContent = params.get("businessName");
 
-const ts = params.get("timestamp");
+    const ts = params.get("timestamp");
 
-if (ts) {
-    document.querySelector("#sub-timestamp").textContent = new Date(ts).toLocaleString();
-} else {
-    document.querySelector("#sub-timestamp").textContent = "";
+    if (ts) {
+        document.querySelector("#sub-timestamp").textContent = new Date(ts).toLocaleString();
+    } else {
+        document.querySelector("#sub-timestamp").textContent = "";
+    }
 }
