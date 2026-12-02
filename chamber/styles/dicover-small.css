@@ -1,0 +1,81 @@
+#discover-cards {
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+    border: none;
+}
+
+.card-disc {
+    margin: 0.5rem;
+    background-color: rgb(135, 157, 207);
+    overflow: hidden;
+    border-color: rgb(186, 191, 222);
+
+    display: grid;
+    grid-template-areas:
+        "name"
+        "photograph"
+        "description"
+        "location"
+        "button";
+}
+
+.card-disc h2 {
+    grid-area: name;
+}
+
+.card-disc figure {
+    grid-area: photograph;
+    margin-left: 10px;
+    overflow: hidden;
+}
+
+.card-disc img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-disc p {
+    grid-area: description;
+    margin: 10px 0 0 10px;
+}
+
+.card-disc address {
+    grid-area: location;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.card-disc button {
+    grid-area: button;
+    padding: 0.5rem;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#visit-message {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem;
+    padding: 0.75rem;
+    background-color: rgb(135, 157, 207);
+    border-radius: 7px;
+}
+
+#visit-message.hidden {
+    display: none;
+}
+
+#close-button {
+    font-size: 1;
+    line-height: 1;
+    padding: 0.3rem 0.6rem;
+    border: none;
+    background: none;
+}
+

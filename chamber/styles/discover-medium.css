@@ -1,0 +1,18 @@
+@media only screen and (min-width: 640px) {
+    .card-disc {
+        grid-template-columns: 300px 1fr;
+        grid-template-areas:
+        "name   name"
+        "photograph description"
+        "photograph location"
+        "button button";
+    }
+
+    .card-disc img {
+        transition: transform 0.2s ease;
+    }
+
+    .card-disc img:hover {
+        transform: scale(1.1);
+    }
+}
