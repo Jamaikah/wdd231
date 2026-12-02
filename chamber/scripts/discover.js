@@ -42,7 +42,7 @@ const lastVisit = Number(localStorage.getItem('lastVisit'));
 const now = Date.now();
 
 if (!lastVisit) {
-  visitMessage.textContent = "Welcome! Let us know if you have any questions.";
+  visitText.textContent = "Welcome! Let us know if you have any questions.";
 } else {
   const days = Math.floor((now - lastVisit) / 86400000);
 
