@@ -308,6 +308,11 @@ dialog::backdrop {
     gap: 0.5rem;
 }
 
+.watchlist-h2 {
+    margin: 1.5rem 0 0 1.7rem;
+    font-family: "Space Grotesk", sans-serif;
+}
+
 .empty-message {
     text-align: center;
     margin: 2rem 1rem;
@@ -325,6 +330,7 @@ dialog::backdrop {
     background-color: #3b5e5e;
     cursor: pointer;
     font-weight: 550;
+    color: #E6E9E8;
     font-family: "Outfit", sans-serif;
 }
 
