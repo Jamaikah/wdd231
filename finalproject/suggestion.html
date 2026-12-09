@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Suggestion page for Aniko website. This website serves as a Suggestion page for those visitors who want to suggest animes they want to be in this website.">
+    <meta name="author" content="Haezell Jamaikah Abdul">
+    <meta property="og:title" content="Aniko Anime Recommendation Website | Suggest an Anime Page">
+    <meta property="og:description" content="Suggest animes that you would like to watch for people who want to watch animes.">
+    <meta property="og:image" content="https://jamaikah.github.io/wdd231/finalproject/images/aniko-icon.jpg">
+    <meta property="og:url" content="https://jamaikah.github.io/wdd231/finalproject/index.html">
+    <title>Aniko | Suggest an Anime</title>
+    <link rel="icon" href="aniko-icon.ico">
+    <link rel="stylesheet" href="styles/aniko.css">
+    <link rel="stylesheet" href="styles/aniko-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <script type="module" src="scripts/aniko.js"></script>
+</head>
+
+<body>
+    <header>
+        <span>Aniko</span>
+        <nav class="navigation" id="navigation">
+            <a href="https://jamaikah.github.io/wdd231/finalproject/index.html">Home</a>
+            <a href="https://jamaikah.github.io/wdd231/finalproject/explore.html">Explore</a>
+            <a href="https://jamaikah.github.io/wdd231/finalproject/watchlist.html">Watchlist</a>
+            <a href="#" aria-current="page">Suggest an Anime</a>
+        </nav>
+
+        <button id="ham-btn" class="hamburger" aria-label="navigation menu"></button>
+    </header>
+
+    <main>
+        <div class="form-title">
+            <h1>Suggest an Anime</h1>
+            <p>Have an anime you'd like to see on Aniko? Let us know! Your suggestion might help someone discover their next favorite anime.</p>
+        </div>
+
+        <div class="layout">
+            <form method="get" action="thankyou.html">
+                <fieldset class="suggestion-form">
+                    <legend>Suggestion Form</legend>
+                    <label for="animeTitle">Anime Title
+                        <input name="animeTitle" id="animeTitle" type="text" title="Enter an Anime title" required>
+                    </label>
+
+                    <label for="animeType">Anime Type
+                        <select name="animeType" id="animeType" title="Select an anime type" required>
+                            <option value="">Select an anime type</option>
+                            <option value="tv-series">TV series</option>
+                            <option value="movie">Movie</option>
+                            <option value="special">Special Episodes / Special Release</option>
+                        </select>
+                    </label>
+
+                    <label for="recoReason">Recommendation Reason (Optional)
+                        <textarea name="recoReason" id="recoReason" title="Why do you recommend this anime?"></textarea>
+                    </label>
+
+                    <button type="submit" class="suggest-button">Suggest!</button>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social">
+            <a href="https://github.com/Jamaikah" target="_blank"><img src="images/github.svg" alt="GitHub Profile"
+                    width="16" height="16"></a>
+            <a href="https://linkedin.com" target="_blank"><img src="images/linkedin.svg" alt="Linkedin Profile"
+                    width="16" height="16"></a>
+            <a href="https://www.facebook.com/haezell.jamaikah" target="_blank"><img src="images/facebook.svg"
+                    alt="Facebook Profile" width="16" height="16"></a>
+            <a href="https://www.instagram.com/maikah.dxd/" target="_blank"><img src="images/instagram.svg"
+                    alt="Instagram Profile" width="16" height="16"></a>
+        </div>
+        <p>© <span id="currentyear"></span> | Haezell Jamaikah Abdul | Philippines
+        </p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
