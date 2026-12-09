@@ -374,18 +374,21 @@ legend {
 }
 
 .suggest-button {
+    margin-top: 10px;
     margin-left: 1rem;
     display: block;
     margin-left: auto;
     margin-right: auto;
     padding: 10px;
-    width: 8%;
+    width: auto;
     border-radius: 5px;
     background-color: #3b5e5e;
     cursor: pointer;
     font-family: "Outfit", sans-serif;
     font-size: 16px;
     color: #E6E9E8;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .thankyou-message {
