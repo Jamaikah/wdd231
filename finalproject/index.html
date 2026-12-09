@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Home page for Aniko website. This website serves as an anime recommendation for people that are new to anime.">
+    <meta name="author" content="Haezell Jamaikah Abdul">
+    <meta property="og:title" content="Aniko Home Page">
+    <meta property="og:description" content="Our final project for the course WDD231. This page is the home page for Aniko website.">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="https://jamaikah.github.io/wdd231/finalproject/index.html">
+    <title>Aniko | Home</title>
+    <link rel="stylesheet" href="styles/aniko.css">
+    <link rel="stylesheet" href="styles/aniko-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Space+Grotesk:wght@300..700&dis play=swap"rel="stylesheet">
+    <script type="module" src="scripts/aniko.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Aniko</h1>
+        <nav class="navigation" id="navigation">
+            <a href="#" aria-current="page">Home</a>
+            <a href="#">Explore</a>
+            <a href="#">Watchlist</a>
+        </nav>
+
+        <button id="ham-btn" class="hamburger" aria-label="navigation menu"></button>
+    </header>
+
+    <main>
+        <div class="hero">
+            <img src="images/hero-image.webp" alt="Hero Image">
+        </div>
+        
+        <h2>Featured Anime</h2>
+        <section class="featured-anime">
+            <img src="images/frieren-featured-image.webp" alt="Frieren the Featured Image">
+            <div>
+                <h3>Frieren: Beyond Journey's End</h3>
+                <p>2023 • 28 episodes • ★ 9.3 • Adventure, Drama, Fantasy</p>
+                <p>"After the defeat of the Demon King, the elf mage Frieren begins a journey to understand people and the meaning of the time she spent with her former companions."</p>
+            </div>
+            
+        </section>
+
+        <section class="reco-anime">
+            <h2>Recommended Animes</h2>
+            <div class="recommended-grid" id="recommended-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social">
+            <a href="https://github.com/Jamaikah" target="_blank"><img src="images/github.svg" alt="GitHub Profile" width="16"
+                    height="16"></a>
+            <a href="https://linkedin.com" target="_blank"><img src="images/linkedin.svg" alt="Linkedin Profile" width="16"
+                    height="16"></a>
+            <a href="https://www.facebook.com/haezell.jamaikah" target="_blank"><img src="images/facebook.svg"
+                    alt="Facebook Profile" width="16" height="16"></a>
+            <a href="https://www.instagram.com/maikah.dxd/" target="_blank"><img src="images/instagram.svg"
+                    alt="Instagram Profile" width="16" height="16"></a>
+        </div>
+        <p>© <span id="currentyear"></span> | Haezell Jamaikah Abdul | Philippines
+        </p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

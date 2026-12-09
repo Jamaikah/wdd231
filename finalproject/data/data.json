@@ -1,0 +1,294 @@
+{
+    "anime": [
+        {
+            "id": 1,
+            "title": "Charlotte",
+            "episodes": 13,
+            "genres": [
+                "Drama",
+                "Supernatural",
+                "Coming-of-Age"
+            ],
+            "description": "A group of teenagers discover that they have special abilities that appear during adolescence. Yuu, who can use his power in unusual ways, gets involved with a student group that helps others with these abilities.",
+            "rating": 7.7,
+            "year": 2015,
+            "image_url": "images/charlotte.webp"
+        },
+        {
+            "id": 2,
+            "title": "Frieren: Beyond Journey's End",
+            "episodes": 28,
+            "genres": [
+                "Adventure",
+                "Drama",
+                "Fantasy"
+            ],
+            "description": "After the defeat of the Demon King, the elf mage Frieren begins a journey to understand people and the meaning of the time she spent with her former companions.",
+            "rating": 9.3,
+            "year": 2023,
+            "image_url": "images/frieren.webp"
+        },
+        {
+            "id": 3,
+            "title": "The Future Diary (Mirai Nikki)",
+            "episodes": 26,
+            "genres": [
+                "Action",
+                "Mystery",
+                "Psychological",
+                "Supernatural",
+                "Thriller"
+            ],
+            "description": "A quiet student receives a diary that can predict the future. He is pulled into a deadly competition with other diary holders, each trying to become the next ruler of time and space.",
+            "rating": 7.4,
+            "year": 2011,
+            "image_url": "images/mirai-nikki.webp"
+        },
+        {
+            "id": 4,
+            "title": "Tokyo Ghoul",
+            "episodes": 48,
+            "genres": [
+                "Action",
+                "Dark Fantasy",
+                "Horror",
+                "Supernatural"
+            ],
+            "description": "After a chance encounter changes his life, college student Ken Kaneki finds himself caught between the human world and the hidden society of flesh-eating ghouls.",
+            "rating": 7.8,
+            "year": 2014,
+            "image_url": "images/tokyo-ghoul.webp"
+        },
+        {
+            "id": 5,
+            "title": "Demon Slayer: Kimetsu no Yaiba",
+            "episodes": 63,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Fantasy"
+            ],
+            "description": "After demons attack his family, Tanjiro joins a group of demon slayers and searches for a way to turn his sister back into a human.",
+            "rating": 8.5,
+            "year": 2019,
+            "image_url": "images/demon-slayer.webp"
+        },
+        {
+            "id": 6,
+            "title": "DARLING in the FRANXX",
+            "episodes": 24,
+            "genres": [
+                "Action",
+                "Drama",
+                "Mecha",
+                "Romance",
+                "Sci-Fi"
+            ],
+            "description": "In a future where children are raised to pilot giant robots, Hiro meets a mysterious girl known as Zero Two. Together, they become partners in the fight against enormous creatures.",
+            "rating": 7.2,
+            "year": 2018,
+            "image_url": "images/darling-in-the-franxx.webp"
+        },
+        {
+            "id": 7,
+            "title": "Haikyu!!",
+            "episodes": 85,
+            "genres": [
+                "Sports",
+                "Comedy",
+                "Drama"
+            ],
+            "description": "Inspired by a volleyball player he once watched, Shoyo Hinata joins his high school's volleyball team. He works with his talented but difficult teammate Kageyama as they aim to compete at the national level.",
+            "rating": 8.4,
+            "year": 2014,
+            "image_url": "images/haikyu.webp"
+        },
+        {
+            "id": 8,
+            "title": "Black Clover",
+            "episodes": 170,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Fantasy"
+            ],
+            "description": "In a world where magic is common, Asta is born without magical abilities. Determined to become the Wizard King, he trains hard and joins a squad of magic knights.",
+            "rating": 8.1,
+            "year": 2017,
+            "image_url": "images/black-clover.webp"
+        },
+        {
+            "id": 9,
+            "title": "Hunter x Hunter (2011)",
+            "episodes": 148,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Fantasy"
+            ],
+            "description": "Young Gon sets out to become a Hunter and find his missing father. Along the way, he makes friends, faces difficult challenges, and discovers how vast and dangerous the world can be.",
+            "rating": 9.0,
+            "year": 2011,
+            "image_url": "images/hunter-x-hunter.webp"
+        },
+        {
+            "id": 10,
+            "title": "Death Note",
+            "episodes": 37,
+            "genres": [
+                "Mystery",
+                "Psychological",
+                "Supernatural",
+                "Thriller"
+            ],
+            "description": "A high school student discovers a notebook that can kill anyone whose name is written in it. He begins using it to create his idea of a better world, while a brilliant detective tries to stop him.",
+            "rating": 8.6,
+            "year": 2006,
+            "image_url": "images/death-note.webp"
+        },
+        {
+            "id": 11,
+            "title": "My Hero Academia",
+            "episodes": 170,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Superhero"
+            ],
+            "description": "In a world where most people have special powers called Quirks, Izuku Midoriya is born without one. His chance to become a hero begins when the world's greatest hero chooses him as his successor.",
+            "rating": 7.9,
+            "year": 2016,
+            "image_url": "images/my-hero-academia.webp"
+        },
+        {
+            "id": 12,
+            "title": "Jujutsu Kaisen",
+            "episodes": 47,
+            "genres": [
+                "Action",
+                "Dark Fantasy",
+                "Supernatural"
+            ],
+            "description": "After swallowing a powerful cursed object to save someone, high school student Yuji Itadori becomes involved in the world of jujutsu sorcerers, who fight dangerous curses.",
+            "rating": 8.5,
+            "year": 2020,
+            "image_url": "images/jujutsu-kaisen.webp"
+        },
+        {
+            "id": 13,
+            "title": "Anohana: The Flower We Saw That Day",
+            "episodes": 11,
+            "genres": [
+                "Drama",
+                "Slice of Life",
+                "Supernatural"
+            ],
+            "description": "A group of childhood friends drift apart after a tragic event. Years later, the appearance of their old friend Menma brings them together again and forces them to face the past.",
+            "rating": 8.3,
+            "year": 2011,
+            "image_url": "images/anohana.webp"
+        },
+        {
+            "id": 14,
+            "title": "Your Lie in April",
+            "episodes": 22,
+            "genres": [
+                "Drama",
+                "Music",
+                "Romance"
+            ],
+            "description": "A young piano prodigy stops playing after a personal loss. His life begins to change when he meets a lively violinist who encourages him to return to music and see the world differently.",
+            "rating": 8.6,
+            "year": 2014,
+            "image_url": "images/your-lie-in-april.webp"
+        },
+        {
+            "id": 15,
+            "title": "Plastic Memories",
+            "episodes": 13,
+            "genres": [
+                "Drama",
+                "Romance",
+                "Sci-Fi"
+            ],
+            "description": "In a future where human-like androids have limited lifespans, a young employee works with an android partner to retrieve those nearing the end of their service. Their work leads to an unexpected connection.",
+            "rating": 7.9,
+            "year": 2015,
+            "image_url": "images/plastic-memories.webp"
+        },
+        {
+            "id": 16,
+            "title": "Angel Beats!",
+            "episodes": 13,
+            "genres": [
+                "Action",
+                "Comedy",
+                "Drama",
+                "Supernatural"
+            ],
+            "description": "A teenager wakes up in a strange afterlife that looks like a school. He joins a group of students who are trying to understand why they are there and what it means to move on.",
+            "rating": 8.0,
+            "year": 2010,
+            "image_url": "images/angel-beats.webp"
+        },
+        {
+            "id": 17,
+            "title": "Classroom of the Elite",
+            "episodes": 38,
+            "genres": [
+                "Drama",
+                "Psychological",
+                "School",
+                "Thriller"
+            ],
+            "description": "At an elite school where students are ranked and rewarded based on their performance, Kiyotaka Ayanokoji and his classmates must navigate strict rules, competition, and hidden schemes.",
+            "rating": 7.7,
+            "year": 2017,
+            "image_url": "images/classroom-of-the-elite.webp"
+        },
+        {
+            "id": 18,
+            "title": "Assassination Classroom",
+            "episodes": 47,
+            "genres": [
+                "Action",
+                "Comedy",
+                "School",
+                "Sci-Fi"
+            ],
+            "description": "A class of students is given a surprising mission: defeat their unusually powerful teacher before the school year ends. As they train, their teacher also helps them grow and improve.",
+            "rating": 8.1,
+            "year": 2015,
+            "image_url": "images/assassination-classroom.webp"
+        },
+        {
+            "id": 19,
+            "title": "The Irregular at Magic High School",
+            "episodes": 52,
+            "genres": [
+                "Action",
+                "Fantasy",
+                "Romance",
+                "Sci-Fi"
+            ],
+            "description": "In a world where magic is treated as a modern technology, siblings Tatsuya and Miyuki enroll in a school for magic users. Their different reputations lead to challenges that reveal Tatsuya's unusual abilities.",
+            "rating": 7.1,
+            "year": 2014,
+            "image_url": "images/irregular-at-magic-high.webp"
+        },
+        {
+            "id": 20,
+            "title": "World Trigger",
+            "episodes": 99,
+            "genres": [
+                "Action",
+                "Sci-Fi",
+                "Supernatural"
+            ],
+            "description": "When mysterious beings from another dimension invade Earth, a defense organization called Border fights to protect the city. A new student with a secret becomes involved with one of its teams.",
+            "rating": 7.5,
+            "year": 2014,
+            "image_url": "images/world-trigger.webp"
+        }
+    ]
+}

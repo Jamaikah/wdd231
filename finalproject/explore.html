@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse, filter, and sort anime on Aniko, then save your favorites to your watchlist.">
+    <meta name="author" content="Haezell Jamaikah Abdul">
+    <meta property="og:title" content="Explore Anime | Aniko">
+    <meta property="og:description" content="Browse 20 anime titles and save the ones you want to watch.">
+    <meta property="og:image" content="https://jamaikah.github.io/wdd231/finalproject/images/hero-image.webp">
+    <meta property="og:url" content="https://jamaikah.github.io/wdd231/finalproject/explore.html">
+    <title>Aniko | Explore</title>
+    <link rel="stylesheet" href="styles/aniko.css">
+    <link rel="stylesheet" href="styles/aniko-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Space+Grotesk:wght@300..700&dis play=swap" rel="stylesheet">
+    <script type="module" src="scripts/aniko.js"></script>
+    <script type="module" src="scripts/explore.js"></script>
+    <script type="module" src="scripts/storage.js"></script>
+    <script type="module" src="scripts/modal.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Aniko</h1>
+        <nav class="navigation" id="navigation">
+            <a href="#">Home</a>
+            <a href="#" aria-current="page">Explore</a>
+            <a href="#">Watchlist</a>
+        </nav>
+        
+        <button id="ham-btn" class="hamburger" aria-label="navigation menu"></button>
+    </header>
+
+    <main>
+        <h2>Explore Animes</h2>
+        
+        <div class="controls">
+            <div>
+                <label for="genre-filter" >Genre</label>
+                <select id="genre-filter">
+                    <option value="all">All genres</option>
+                </select>
+            </div>
+            <div>
+                <label for="sort-select">Sort by</label>
+                <select id="sort-select">
+                    <option value="rating-desc">Highest rated</option>
+                    <option value="year-desc">Newest first</option>
+                    <option value="year-asc">Oldest first</option>
+                    <option value="title-asc">Title (A to Z)</option>
+                    <option value="episodes-asc">Fewest episodes</option>
+                </select>
+            </div>
+        </div>
+        
+        <p id="result-count" class="result-count"></p>
+        <section id="anime-grid" class="recommended-grid explore-grid"></section>
+        
+        <dialog id="anime-modal" aria-labelledby="modal-title">
+            <div class="modal-content">
+                <button type="button" id="modal-close" aria-label="Close details">×</button>
+                <img id="modal-image" src="images/frieren.webp" alt="" width="300" height="420">
+                <div class="modal-text">
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-meta"></p>
+                    <p id="modal-genres"></p>
+                    <p id="modal-description"></p>
+                    <button type="button" id="modal-watchlist">Add to Watchlist</button>
+                </div>
+            </div>
+        </dialog>
+    </main>
+    
+    <footer>
+        <div class="social">
+            <a href="https://github.com/Jamaikah" target="_blank"><img src="images/github.svg" alt="GitHub Profile" width="16"
+                    height="16"></a>
+            <a href="https://linkedin.com" target="_blank"><img src="images/linkedin.svg" alt="Linkedin Profile" width="16"
+                    height="16"></a>
+            <a href="https://www.facebook.com/haezell.jamaikah" target="_blank"><img src="images/facebook.svg"
+                    alt="Facebook Profile" width="16" height="16"></a>
+            <a href="https://www.instagram.com/maikah.dxd/" target="_blank"><img src="images/instagram.svg"
+                    alt="Instagram Profile" width="16" height="16"></a>
+        </div>
+        <p>© <span id="currentyear"></span> | Haezell Jamaikah Abdul | Philippines
+        </p>
+        <p id="lastModified"></p>
+    </footer>
+</body>

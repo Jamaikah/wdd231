@@ -1,0 +1,46 @@
+@media only screen and (min-width : 900px) {
+    .reco-anime {
+        padding: 3rem 2rem;
+    }
+
+    .recommended-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2.5rem;
+    }
+
+    .card img {
+        height: 380px;
+    }
+
+    .card-body h3 {
+        font-size: 1.1rem;
+    }
+    
+    .card-body p {
+        font-size: 0.9rem;
+    }
+
+    .hamburger {
+        display: none;
+    }
+    
+    .navigation {
+        display: flex;
+        flex-direction: row;
+        position: static;
+        width: auto;
+        margin-left: auto;
+        margin-right: 1rem;
+        gap: 2rem;
+    }
+    
+    .navigation a {
+        border: none;
+        text-decoration: none;
+        color: #E6E9E8;
+    }
+
+    .navigation a:hover{
+        background-color: #5b9595;
+    }
+}
