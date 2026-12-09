@@ -233,11 +233,12 @@ label, select, option {
     background-color: #3b5e5e;
     cursor: pointer;
     font-weight: 550;
+    color: #E6E9E8;
     font-family: "Outfit", sans-serif;
 }
 
-.details:hover, .remove-button:hover {
-    background-color: #E6E9E8;
+.details:hover, .remove-button:hover, #modal-watchlist:hover, .suggest-button:hover {
+    background-color: #5b9595;
 }
 
 dialog {
@@ -289,10 +290,6 @@ dialog::backdrop {
     border-radius: 5px;
     font-family: "Outfit", sans-serif;
     cursor: pointer;
-}
-
-#modal-watchlist:hover {
-    background-color: #5b9595;
 }
 
 .card-actions {
@@ -379,10 +376,6 @@ legend {
     font-family: "Outfit", sans-serif;
     font-size: 16px;
     color: #E6E9E8;
-}
-
-.suggest-button:hover {
-    background-color: #5b9595;
 }
 
 .thankyou-message {
